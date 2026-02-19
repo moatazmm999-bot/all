@@ -574,13 +574,13 @@ export default function BraceletsPage() {
               >
                 أُطلب قطعتك
               </button>
-              <button
-                onClick={scrollToCollection}
-                className="px-10 py-4 border border-[#243247] text-[#243247] font-semibold transition-all duration-300 hover:bg-[#243247] hover:text-[#e7ddcc]"
-                style={{ fontFamily: "'amiri', serif", letterSpacing: '0.1em', fontSize: '0.85rem' }}
+              <a
+                href="/"
+                className="px-10 py-4 border border-[#243247] text-[#243247] font-semibold transition-all duration-300 hover:bg-[#243247] hover:text-[#e7ddcc] hover:opacity-90 inline-block text-center"
+                style={{ fontFamily: "'Cinzel', serif", letterSpacing: '0.15em', fontSize: '0.85rem' }}
               >
-                اكتشف التشكيلة
-              </button>
+                ORZI 1998
+              </a>
             </div>
           </div>
 
